@@ -1,0 +1,91 @@
+{
+  "color": {
+    "$type": "color",
+    "surface": {
+      "page": {
+        "$value": "{palette.grey.page}"
+      },
+      "inverse": {
+        "$value": "{palette.navy.900}"
+      },
+      "inverse-raised": {
+        "$value": "{palette.navy.900-a97}"
+      },
+      "inverse-sunken": {
+        "$value": "{palette.black-alpha.20}"
+      }
+    },
+    "text": {
+      "on-accent": {
+        "$value": "{palette.navy.900}"
+      },
+      "inverse": {
+        "strong": {
+          "$value": "{palette.white}"
+        },
+        "title": {
+          "$value": "{palette.white-alpha.90}"
+        },
+        "default": {
+          "$value": "{palette.white-alpha.88}"
+        },
+        "item": {
+          "$value": "{palette.white-alpha.82}"
+        },
+        "subtle": {
+          "$value": "{palette.white-alpha.72}"
+        },
+        "muted": {
+          "$value": "{palette.white-alpha.55}"
+        },
+        "$description": "Six white levels on navy. Candidates to merge: title/default/item (0.90/0.88/0.82)."
+      }
+    },
+    "accent": {
+      "default": {
+        "$value": "{palette.green.300}"
+      },
+      "strong": {
+        "$value": "{palette.green.600}"
+      },
+      "line": {
+        "$value": "{palette.green.400-a30}"
+      },
+      "tint": {
+        "$value": "{palette.green.400-a15}"
+      }
+    },
+    "border": {
+      "inverse": {
+        "section": {
+          "$value": "{palette.white-alpha.07}"
+        },
+        "footer": {
+          "$value": "{palette.white-alpha.06}"
+        },
+        "item": {
+          "$value": "{palette.white-alpha.05}"
+        },
+        "faint": {
+          "$value": "{palette.white-alpha.04}"
+        },
+        "$description": "Four divider levels on navy (0.07 to 0.04). Candidates to merge."
+      }
+    },
+    "interactive": {
+      "inverse": {
+        "bg": {
+          "$value": "{palette.white-alpha.08}"
+        },
+        "bg-hover": {
+          "$value": "{palette.white-alpha.14}"
+        }
+      }
+    },
+    "shadow": {
+      "overlay": {
+        "$value": "{palette.black-alpha.60}"
+      }
+    }
+  }
+}

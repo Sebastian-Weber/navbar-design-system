@@ -1,0 +1,174 @@
+{
+  "palette": {
+    "$type": "color",
+    "white": {
+      "$value": "#ffffff"
+    },
+    "black": {
+      "$value": "#000000"
+    },
+    "navy": {
+      "900": {
+        "$value": "#161929"
+      },
+      "900-a97": {
+        "$value": "rgba(19, 22, 38, 0.97)"
+      },
+      "$description": "navy-900-a97 is the dropdown background. Its base #131626 is a slightly different navy than 900."
+    },
+    "green": {
+      "300": {
+        "$value": "#a8cf4e"
+      },
+      "600": {
+        "$value": "#7fa038"
+      },
+      "400-a30": {
+        "$value": "rgba(141, 198, 63, 0.3)"
+      },
+      "400-a15": {
+        "$value": "rgba(141, 198, 63, 0.15)"
+      },
+      "$description": "green-400 (#8dc63f) appears only with transparency."
+    },
+    "white-alpha": {
+      "14": {
+        "$value": "rgba(255, 255, 255, 0.14)"
+      },
+      "55": {
+        "$value": "rgba(255, 255, 255, 0.55)"
+      },
+      "72": {
+        "$value": "rgba(255, 255, 255, 0.72)"
+      },
+      "82": {
+        "$value": "rgba(255, 255, 255, 0.82)"
+      },
+      "88": {
+        "$value": "rgba(255, 255, 255, 0.88)"
+      },
+      "90": {
+        "$value": "rgba(255, 255, 255, 0.9)"
+      },
+      "04": {
+        "$value": "rgba(255, 255, 255, 0.04)"
+      },
+      "05": {
+        "$value": "rgba(255, 255, 255, 0.05)"
+      },
+      "06": {
+        "$value": "rgba(255, 255, 255, 0.06)"
+      },
+      "07": {
+        "$value": "rgba(255, 255, 255, 0.07)"
+      },
+      "08": {
+        "$value": "rgba(255, 255, 255, 0.08)"
+      }
+    },
+    "black-alpha": {
+      "10": {
+        "$value": "rgba(0, 0, 0, 0.1)"
+      },
+      "20": {
+        "$value": "rgba(0, 0, 0, 0.2)"
+      },
+      "60": {
+        "$value": "rgba(0, 0, 0, 0.6)"
+      }
+    },
+    "grey": {
+      "50": {
+        "$value": "#fafafa"
+      },
+      "100": {
+        "$value": "#f5f5f5"
+      },
+      "150": {
+        "$value": "#f3f3f5"
+      },
+      "200": {
+        "$value": "#eceef2"
+      },
+      "250": {
+        "$value": "#ececf0"
+      },
+      "300": {
+        "$value": "#e9ebef"
+      },
+      "350": {
+        "$value": "#e5e5e5"
+      },
+      "400": {
+        "$value": "#cbced4"
+      },
+      "500": {
+        "$value": "#a1a1a1"
+      },
+      "600": {
+        "$value": "#717182"
+      },
+      "700": {
+        "$value": "#525252"
+      },
+      "800": {
+        "$value": "#262626"
+      },
+      "900": {
+        "$value": "#171717"
+      },
+      "950": {
+        "$value": "#0a0a0a"
+      },
+      "page": {
+        "$value": "#eef0f5"
+      },
+      "$description": "Neutrals from the Figma Make (shadcn) template, converted from oklch to hex. page is the demo page background."
+    },
+    "red": {
+      "500": {
+        "$value": "#fb2c36"
+      },
+      "600": {
+        "$value": "#d4183d"
+      },
+      "900": {
+        "$value": "#82181a"
+      }
+    },
+    "chart": {
+      "orange": {
+        "$value": "#f54900"
+      },
+      "teal": {
+        "$value": "#009689"
+      },
+      "petrol": {
+        "$value": "#104e64"
+      },
+      "amber": {
+        "$value": "#ffb900"
+      },
+      "amber-dark": {
+        "$value": "#fe9a00"
+      },
+      "blue": {
+        "$value": "#1447e6"
+      },
+      "emerald": {
+        "$value": "#00bc7d"
+      },
+      "violet": {
+        "$value": "#ad46ff"
+      },
+      "rose": {
+        "$value": "#ff2056"
+      },
+      "$description": "Chart colours of the shadcn template, unchanged. Brand chart palette still open."
+    },
+    "$description": "Tier 1. Raw values, named by hue and step. Own namespace (--palette-*) so they never collide with Tailwind's built-in --color-* palette.",
+    "transparent": {
+      "$value": "transparent"
+    }
+  }
+}

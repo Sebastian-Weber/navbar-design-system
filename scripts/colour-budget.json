@@ -1,0 +1,7 @@
+{
+  "$description": "Maximum number of raw colours (hex, rgb(a), oklch) in active code: src without comments, stories and generated tokens. May only go down: lower it when you remove raw colours (npm run check:tokens -- --set-budget). The remaining ones in chart.tsx are recharts attribute selectors, not colours.",
+  "max": 5,
+  "files": {
+    "src/app/components/ui/chart.tsx": 5
+  }
+}

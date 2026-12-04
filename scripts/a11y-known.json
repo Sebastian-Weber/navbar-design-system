@@ -1,0 +1,8 @@
+{
+  "$description": "axe violations that came with the imported navbar. The gate reports them but does not fail on them; any other violation fails. Remove an entry once it is fixed (check-a11y.mjs says when).",
+  "stories": {
+    "navbar-navbar--default": { "rules": ["link-name"], "since": "2026-12-04", "note": "Logo link has no accessible name (NavbarC, <a href=\"#\"><Logo /></a>)." },
+    "navbar-navbar--dropdown-open": { "rules": ["link-name"], "since": "2026-12-04", "note": "Logo link has no accessible name." },
+    "navbar-navbar--mobile-menu-open": { "rules": ["button-name"], "since": "2026-12-04", "note": "Close button (X icon) has no accessible name." }
+  }
+}

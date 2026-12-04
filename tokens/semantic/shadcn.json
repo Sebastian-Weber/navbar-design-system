@@ -1,0 +1,208 @@
+{
+  "shadcn-light": {
+    "$type": "color",
+    "$description": "shadcn/ui variables in light mode (:root). The template default was grey; primary and ring now use the brand. The light ring uses the darker green: the light green has only 1.79:1 on white.",
+    "background": {
+      "$value": "{palette.white}"
+    },
+    "foreground": {
+      "$value": "{palette.grey.950}"
+    },
+    "card": {
+      "$value": "{palette.white}"
+    },
+    "card-foreground": {
+      "$value": "{palette.grey.950}"
+    },
+    "popover": {
+      "$value": "{palette.white}"
+    },
+    "popover-foreground": {
+      "$value": "{palette.grey.950}"
+    },
+    "primary": {
+      "$value": "{color.surface.inverse}"
+    },
+    "primary-foreground": {
+      "$value": "{palette.white}"
+    },
+    "secondary": {
+      "$value": "{palette.grey.200}"
+    },
+    "secondary-foreground": {
+      "$value": "{color.surface.inverse}"
+    },
+    "muted": {
+      "$value": "{palette.grey.250}"
+    },
+    "muted-foreground": {
+      "$value": "{palette.grey.600}"
+    },
+    "accent": {
+      "$value": "{palette.grey.300}"
+    },
+    "accent-foreground": {
+      "$value": "{color.surface.inverse}"
+    },
+    "destructive": {
+      "$value": "{palette.red.600}"
+    },
+    "destructive-foreground": {
+      "$value": "{palette.white}"
+    },
+    "border": {
+      "$value": "{palette.black-alpha.10}"
+    },
+    "input": {
+      "$value": "{palette.transparent}"
+    },
+    "input-background": {
+      "$value": "{palette.grey.150}"
+    },
+    "switch-background": {
+      "$value": "{palette.grey.400}"
+    },
+    "ring": {
+      "$value": "{color.accent.strong}"
+    },
+    "chart-1": {
+      "$value": "{palette.chart.orange}"
+    },
+    "chart-2": {
+      "$value": "{palette.chart.teal}"
+    },
+    "chart-3": {
+      "$value": "{palette.chart.petrol}"
+    },
+    "chart-4": {
+      "$value": "{palette.chart.amber}"
+    },
+    "chart-5": {
+      "$value": "{palette.chart.amber-dark}"
+    },
+    "sidebar": {
+      "$value": "{palette.grey.50}"
+    },
+    "sidebar-foreground": {
+      "$value": "{palette.grey.950}"
+    },
+    "sidebar-primary": {
+      "$value": "{color.surface.inverse}"
+    },
+    "sidebar-primary-foreground": {
+      "$value": "{palette.grey.50}"
+    },
+    "sidebar-accent": {
+      "$value": "{palette.grey.100}"
+    },
+    "sidebar-accent-foreground": {
+      "$value": "{palette.grey.900}"
+    },
+    "sidebar-border": {
+      "$value": "{palette.grey.350}"
+    },
+    "sidebar-ring": {
+      "$value": "{color.accent.strong}"
+    }
+  },
+  "shadcn-dark": {
+    "$type": "color",
+    "$description": "shadcn/ui variables in dark mode (.dark). Dark mode uses the navbar navy as background and the green as primary.",
+    "background": {
+      "$value": "{color.surface.inverse}"
+    },
+    "foreground": {
+      "$value": "{palette.white}"
+    },
+    "card": {
+      "$value": "{color.surface.inverse}"
+    },
+    "card-foreground": {
+      "$value": "{palette.white}"
+    },
+    "popover": {
+      "$value": "{color.surface.inverse-raised}"
+    },
+    "popover-foreground": {
+      "$value": "{palette.white}"
+    },
+    "primary": {
+      "$value": "{color.accent.default}"
+    },
+    "primary-foreground": {
+      "$value": "{color.text.on-accent}"
+    },
+    "secondary": {
+      "$value": "{color.interactive.inverse.bg}"
+    },
+    "secondary-foreground": {
+      "$value": "{palette.white}"
+    },
+    "muted": {
+      "$value": "{color.interactive.inverse.bg}"
+    },
+    "muted-foreground": {
+      "$value": "{color.text.inverse.subtle}"
+    },
+    "accent": {
+      "$value": "{color.interactive.inverse.bg-hover}"
+    },
+    "accent-foreground": {
+      "$value": "{palette.white}"
+    },
+    "destructive": {
+      "$value": "{palette.red.900}"
+    },
+    "destructive-foreground": {
+      "$value": "{palette.red.500}"
+    },
+    "border": {
+      "$value": "{color.interactive.inverse.bg-hover}"
+    },
+    "input": {
+      "$value": "{color.interactive.inverse.bg-hover}"
+    },
+    "ring": {
+      "$value": "{color.accent.default}"
+    },
+    "chart-1": {
+      "$value": "{palette.chart.blue}"
+    },
+    "chart-2": {
+      "$value": "{palette.chart.emerald}"
+    },
+    "chart-3": {
+      "$value": "{palette.chart.amber-dark}"
+    },
+    "chart-4": {
+      "$value": "{palette.chart.violet}"
+    },
+    "chart-5": {
+      "$value": "{palette.chart.rose}"
+    },
+    "sidebar": {
+      "$value": "{color.surface.inverse}"
+    },
+    "sidebar-foreground": {
+      "$value": "{palette.white}"
+    },
+    "sidebar-primary": {
+      "$value": "{color.accent.default}"
+    },
+    "sidebar-primary-foreground": {
+      "$value": "{color.text.on-accent}"
+    },
+    "sidebar-accent": {
+      "$value": "{color.interactive.inverse.bg}"
+    },
+    "sidebar-accent-foreground": {
+      "$value": "{palette.white}"
+    },
+    "sidebar-border": {
+      "$value": "{color.border.inverse.section}"
+    },
+    "sidebar-ring": {
+      "$value": "{color.accent.default}"
+    }
+  }
+}

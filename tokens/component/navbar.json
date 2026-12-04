@@ -1,0 +1,132 @@
+{
+  "navbar": {
+    "height": {
+      "$type": "dimension",
+      "$value": "68px"
+    },
+    "bg": {
+      "$value": "{color.surface.inverse}"
+    },
+    "logo": {
+      "$value": "{color.accent.default}"
+    },
+    "link": {
+      "color": {
+        "$value": "{color.text.inverse.default}"
+      },
+      "color-hover": {
+        "$value": "{color.text.inverse.strong}"
+      },
+      "underline": {
+        "$value": "{color.accent.default}"
+      },
+      "chevron": {
+        "$value": "{color.text.inverse.muted}"
+      },
+      "chevron-open": {
+        "$value": "{color.accent.default}"
+      }
+    },
+    "phone": {
+      "color": {
+        "$value": "{color.text.inverse.subtle}"
+      },
+      "icon": {
+        "$value": "{color.accent.default}"
+      }
+    },
+    "menu-button": {
+      "$value": "{color.text.inverse.subtle}"
+    },
+    "cta": {
+      "bg-from": {
+        "$value": "{color.accent.default}"
+      },
+      "bg-to": {
+        "$value": "{color.accent.strong}"
+      },
+      "text": {
+        "$value": "{color.text.on-accent}"
+      }
+    },
+    "dropdown": {
+      "bg": {
+        "$value": "{color.surface.inverse-raised}"
+      },
+      "border-top": {
+        "$value": "{color.accent.line}"
+      },
+      "border-bottom": {
+        "$value": "{color.border.inverse.faint}"
+      },
+      "shadow": {
+        "$value": "{color.shadow.overlay}"
+      },
+      "title": {
+        "$value": "{color.text.inverse.title}"
+      },
+      "title-hover": {
+        "$value": "{color.accent.default}"
+      },
+      "sub": {
+        "$value": "{color.text.inverse.subtle}"
+      },
+      "image-tint": {
+        "$value": "{color.accent.tint}"
+      },
+      "underline": {
+        "$value": "{color.accent.default}"
+      }
+    },
+    "mobile": {
+      "bg": {
+        "$value": "{color.surface.inverse}"
+      },
+      "text": {
+        "$value": "{color.text.inverse.strong}"
+      },
+      "border-section": {
+        "$value": "{color.border.inverse.section}"
+      },
+      "border-item": {
+        "$value": "{color.border.inverse.item}"
+      },
+      "border-footer": {
+        "$value": "{color.border.inverse.footer}"
+      },
+      "item-color": {
+        "$value": "{color.text.inverse.default}"
+      },
+      "item-color-open": {
+        "$value": "{color.text.inverse.strong}"
+      },
+      "icon": {
+        "$value": "{color.accent.default}"
+      },
+      "chevron": {
+        "$value": "{color.text.inverse.default}"
+      },
+      "submenu-bg": {
+        "$value": "{color.surface.inverse-sunken}"
+      },
+      "submenu-border": {
+        "$value": "{color.border.inverse.faint}"
+      },
+      "submenu-title": {
+        "$value": "{color.text.inverse.item}"
+      },
+      "submenu-sub": {
+        "$value": "{color.text.inverse.subtle}"
+      },
+      "close-bg": {
+        "$value": "{color.interactive.inverse.bg}"
+      },
+      "close-bg-hover": {
+        "$value": "{color.interactive.inverse.bg-hover}"
+      },
+      "close-icon": {
+        "$value": "{color.text.inverse.strong}"
+      }
+    }
+  }
+}

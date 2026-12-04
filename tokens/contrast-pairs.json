@@ -1,0 +1,234 @@
+{
+  "$description": "Text/background pairs checked against WCAG 2.2 AA. Names are variable names from tokens/build/tokens.json; light:/dark: picks a shadcn mode. base is what shows through a transparent background. size: normal = 4.5:1, large = 3:1, graphic (icons, focus ring) = 3:1. A pair with knownFailure is reported but does not fail the gate; remove it once fixed.",
+  "pairs": [
+    {
+      "text": "navbar-link-color",
+      "bg": "navbar-bg",
+      "size": "normal",
+      "where": "Desktop links"
+    },
+    {
+      "text": "navbar-phone-color",
+      "bg": "navbar-bg",
+      "size": "normal",
+      "where": "Phone number"
+    },
+    {
+      "text": "navbar-link-chevron",
+      "bg": "navbar-bg",
+      "size": "graphic",
+      "where": "Chevron next to dropdown links"
+    },
+    {
+      "text": "navbar-phone-icon",
+      "bg": "navbar-bg",
+      "size": "graphic",
+      "where": "Phone icon"
+    },
+    {
+      "text": "navbar-menu-button",
+      "bg": "navbar-bg",
+      "size": "graphic",
+      "where": "Menu button (tablet, mobile)"
+    },
+    {
+      "text": "navbar-cta-text",
+      "bg": "navbar-cta-bg-from",
+      "size": "normal",
+      "where": "CTA, left end of the gradient"
+    },
+    {
+      "text": "navbar-cta-text",
+      "bg": "navbar-cta-bg-to",
+      "size": "normal",
+      "where": "CTA, right end of the gradient"
+    },
+    {
+      "text": "navbar-dropdown-title",
+      "bg": "navbar-dropdown-bg",
+      "size": "normal",
+      "where": "Dropdown card title",
+      "base": "color-surface-page"
+    },
+    {
+      "text": "navbar-dropdown-title-hover",
+      "bg": "navbar-dropdown-bg",
+      "size": "normal",
+      "where": "Dropdown card title on hover",
+      "base": "color-surface-page"
+    },
+    {
+      "text": "navbar-dropdown-sub",
+      "bg": "navbar-dropdown-bg",
+      "size": "normal",
+      "where": "Dropdown card subline, 12px",
+      "base": "color-surface-page"
+    },
+    {
+      "text": "navbar-mobile-item-color",
+      "bg": "navbar-mobile-bg",
+      "size": "normal",
+      "where": "Mobile menu items"
+    },
+    {
+      "text": "navbar-mobile-icon",
+      "bg": "navbar-mobile-bg",
+      "size": "graphic",
+      "where": "Mobile menu arrows and icons"
+    },
+    {
+      "text": "navbar-mobile-submenu-title",
+      "bg": "navbar-mobile-submenu-bg",
+      "size": "normal",
+      "where": "Mobile submenu title, 12px",
+      "base": "navbar-mobile-bg"
+    },
+    {
+      "text": "navbar-mobile-submenu-sub",
+      "bg": "navbar-mobile-submenu-bg",
+      "size": "normal",
+      "where": "Mobile submenu subline, 12px",
+      "base": "navbar-mobile-bg"
+    },
+    {
+      "text": "light:foreground",
+      "bg": "light:background",
+      "size": "normal",
+      "where": "shadcn light: body text"
+    },
+    {
+      "text": "light:primary-foreground",
+      "bg": "light:primary",
+      "size": "normal",
+      "where": "shadcn light: primary button",
+      "base": "light:background"
+    },
+    {
+      "text": "light:secondary-foreground",
+      "bg": "light:secondary",
+      "size": "normal",
+      "where": "shadcn light: secondary button",
+      "base": "light:background"
+    },
+    {
+      "text": "light:muted-foreground",
+      "bg": "light:background",
+      "size": "normal",
+      "where": "shadcn light: descriptions"
+    },
+    {
+      "text": "light:muted-foreground",
+      "bg": "light:muted",
+      "size": "normal",
+      "where": "shadcn light: descriptions on muted surfaces",
+      "base": "light:background",
+      "knownFailure": {
+        "since": "2026-12-04"
+      }
+    },
+    {
+      "text": "light:accent-foreground",
+      "bg": "light:accent",
+      "size": "normal",
+      "where": "shadcn light: hover state",
+      "base": "light:background"
+    },
+    {
+      "text": "light:card-foreground",
+      "bg": "light:card",
+      "size": "normal",
+      "where": "shadcn light: card text",
+      "base": "light:background"
+    },
+    {
+      "text": "light:popover-foreground",
+      "bg": "light:popover",
+      "size": "normal",
+      "where": "shadcn light: popover text",
+      "base": "light:background"
+    },
+    {
+      "text": "light:destructive-foreground",
+      "bg": "light:destructive",
+      "size": "normal",
+      "where": "shadcn light: destructive alert",
+      "base": "light:background"
+    },
+    {
+      "text": "light:ring",
+      "bg": "light:background",
+      "size": "graphic",
+      "where": "shadcn light: focus ring"
+    },
+    {
+      "text": "dark:foreground",
+      "bg": "dark:background",
+      "size": "normal",
+      "where": "shadcn dark: body text"
+    },
+    {
+      "text": "dark:primary-foreground",
+      "bg": "dark:primary",
+      "size": "normal",
+      "where": "shadcn dark: primary button",
+      "base": "dark:background"
+    },
+    {
+      "text": "dark:secondary-foreground",
+      "bg": "dark:secondary",
+      "size": "normal",
+      "where": "shadcn dark: secondary button",
+      "base": "dark:background"
+    },
+    {
+      "text": "dark:muted-foreground",
+      "bg": "dark:background",
+      "size": "normal",
+      "where": "shadcn dark: descriptions"
+    },
+    {
+      "text": "dark:muted-foreground",
+      "bg": "dark:muted",
+      "size": "normal",
+      "where": "shadcn dark: descriptions on muted surfaces",
+      "base": "dark:background"
+    },
+    {
+      "text": "dark:accent-foreground",
+      "bg": "dark:accent",
+      "size": "normal",
+      "where": "shadcn dark: hover state",
+      "base": "dark:background"
+    },
+    {
+      "text": "dark:card-foreground",
+      "bg": "dark:card",
+      "size": "normal",
+      "where": "shadcn dark: card text",
+      "base": "dark:background"
+    },
+    {
+      "text": "dark:popover-foreground",
+      "bg": "dark:popover",
+      "size": "normal",
+      "where": "shadcn dark: popover text",
+      "base": "dark:background"
+    },
+    {
+      "text": "dark:destructive-foreground",
+      "bg": "dark:destructive",
+      "size": "normal",
+      "where": "shadcn dark: destructive alert",
+      "base": "dark:background",
+      "knownFailure": {
+        "since": "2026-12-04"
+      }
+    },
+    {
+      "text": "dark:ring",
+      "bg": "dark:background",
+      "size": "graphic",
+      "where": "shadcn dark: focus ring"
+    }
+  ]
+}
