@@ -36,6 +36,7 @@ The gate runs:
 - **Token references**: every `--navbar-*`, `--color-*` and `--palette-*` the code names exists
 - **Colour budget**: raw colours (hex, rgb(a), oklch) in active code may not exceed `scripts/colour-budget.json` (only goes down)
 - **Contrast**: every pair in `tokens/contrast-pairs.json` against WCAG 2.2 AA, transparent colours composited over their background
+- **Typecheck**: all components, including the shadcn ones the app does not use yet (a missing package shows up here)
 - **Build**: app and Storybook
 - **Accessibility**: axe on every story, shadcn stories in light and dark mode
 
